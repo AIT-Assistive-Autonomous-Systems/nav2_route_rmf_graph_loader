@@ -1,0 +1,13 @@
+# Sparse graph: junctions and named waypoints only, as emitted by the site
+# generator. Loading it with target_node_spacing 5.0 must reproduce dense.nav.yaml.
+building_name: test_site
+levels:
+  L1:
+    vertices:
+      - [0.0, 0.0, {name: start, is_charger: true}]
+      - [20.0, 0.0, {name: middle}]
+      - [20.0, 12.0, {}]
+    lanes:
+      - [0, 1, {speed_limit: 0.0}]
+      - [1, 0, {speed_limit: 0.0}]
+      - [1, 2, {speed_limit: 2.5, cost: 6.0}]
